@@ -30,7 +30,7 @@ Contributions open with version 0.0.1 of Ariane: [contributing guide](docs/CONTR
 
 | Repository | Content |
 | :--- | :--- |
-| [ariane](https://github.com/FantasmaGlad/ariane) | The program: service, command, API |
+| [ariane](https://github.com/FantasmaGlad/ariane) | Manager for Minecraft servers, in development |
 | [ariane-companion](https://github.com/FantasmaGlad/ariane-companion) | Optional server mod for measures |
 | [ariane-security](https://github.com/FantasmaGlad/ariane-security) | Vulnerability reports and release keys |
 | [ariane-web](https://github.com/FantasmaGlad/ariane-web) | Home page |
